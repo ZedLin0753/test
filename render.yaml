@@ -1,0 +1,8 @@
+services:
+  - type: web
+    name: fastapi-gpu-service
+    env: docker
+    plan: starter  # 免費版可用，若用 GPU 請升級為付費方案
+    dockerContext: .
+    dockerfilePath: Dockerfile
+    region: oregon  # 或 frankfurt 看地理位置
